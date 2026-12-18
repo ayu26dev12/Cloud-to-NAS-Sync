@@ -1,0 +1,9 @@
+.env
+@"
+.env
+*.log
+__pycache__/
+*.pyc
+pending_queue.jsonl
+state.json
+"@ | Set-Content .gitignore

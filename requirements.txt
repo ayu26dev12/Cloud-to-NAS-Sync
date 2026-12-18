@@ -1,0 +1,8 @@
+boto3==1.35.0
+botocore==1.35.0
+requests==2.32.3
+urllib3==2.2.3
+flask==3.0.3
+waitress==3.0.0
+python-dotenv==1.0.1
+tqdm==4.66.5
