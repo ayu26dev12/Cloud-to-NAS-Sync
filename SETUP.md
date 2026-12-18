@@ -21,7 +21,7 @@ R2 Bucket (datasets/*.zip)
 ---
 
 ## Prerequisites
-
+This is compatible with AWS S3.
 - Windows 10/11 or Windows Server 2019+
 - Python 3.11+ installed → https://www.python.org/downloads/
 - QNAP NAS accessible on your network
